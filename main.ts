@@ -37,6 +37,5 @@ try {
   mkdirSync(dirname(destination), { recursive: true });
   writeFileSync(destination, text, "utf8");
 }
-console.log(
-  `late excuse (${[...text].length} chars, ${text.split(/\s+/).length} words) written to ${destination}`,
-);
+const words = text.split(/\s+/).length;
+console.log(`late excuse (${[...text].length}/160 chars, ${words} words) written to ${destination}`);
